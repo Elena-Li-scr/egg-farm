@@ -1,0 +1,55 @@
+.egg-products {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 100%;
+    height: auto;
+    gap: 15px;
+}
+
+.egg-products-description,
+.egg-products-description-2 {
+    font-size: clamp(16px, 1.2vw, 20px);
+    font-weight: 500;
+    color: #303030;
+}
+
+.egg-products-description-2 {
+    color: #707070;
+}
+
+.little-egg-big-grey {
+    display: none;
+}
+
+.prod-items-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4%;
+    margin-bottom: 10%;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.gap {
+    height: 30px;
+}
+
+@media screen and (min-width: 1024px) {
+    .gap {
+        display: none;
+    }
+
+    .prod-items-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .little-egg-big-grey {
+        display: block;
+    }
+
+    .little-egg-big {
+        display: none;
+    }
+}

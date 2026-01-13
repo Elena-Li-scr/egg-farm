@@ -1,0 +1,440 @@
+.info {
+  position: relative;
+  width: 100%;
+  padding-top: 20px;
+}
+
+.info-text {
+  color: #707070;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 9px;
+  margin-top: 10px;
+}
+
+.items-info-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 15px;
+  gap: 15px;
+}
+
+.items-info-list> :nth-child(n + 3) {
+  display: none;
+}
+
+.phone-button {
+  color: #5cb538;
+  background-color: inherit;
+  border: #5cb538 solid 1px;
+  border-radius: 21px;
+  width: 137px;
+  height: 42px;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 12px auto;
+  gap: 5px;
+}
+
+.notice-items {
+  margin-bottom: 25px;
+}
+
+.notice-header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+}
+
+.notice-header h5 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.contacts {
+  width: 100%;
+}
+
+.contacts-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.contacts-item-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 50%;
+  margin-right: 20px;
+}
+
+.contact-item {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+  border-bottom: 1px solid #707070;
+  padding: 5px 0px;
+  width: 100%;
+  margin-right: 20px;
+}
+
+.contact-item:last-child {
+  border-bottom: none;
+}
+
+.contact-item img {
+  width: 15px;
+  height: 15px;
+}
+
+.contact-item p {
+  font-size: 12px;
+  font-weight: 500;
+  color: #707070;
+}
+
+.contacts-item-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 50%;
+  padding-left: 15px;
+}
+
+.contacts-item-right p {
+  font-size: 14px;
+  font-weight: 500;
+  color: #707070;
+}
+
+.contacts-item-right div {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+}
+
+.contacts-item-right div img {
+  width: 17px;
+  height: 16px;
+}
+
+.contacts-item-right div p {
+  color: #303030;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.notice-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.notice {
+  width: 100%;
+}
+
+.notice-b {
+  display: none;
+}
+
+.notice-header-img {
+  display: none;
+}
+
+/* contacts-b */
+
+.contacts-b {
+  display: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .info {
+    padding-top: 40px;
+  }
+
+  .items-info-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+
+  }
+
+  .items-info-list> :nth-child(n + 3) {
+    display: flex;
+  }
+
+  .info-text {
+    font-size: 14px;
+  }
+
+  .call-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    background-color: #e4e4e4;
+    border-radius: 9px;
+  }
+
+  .call-info>p {
+    font-size: 12px;
+    font-weight: 500;
+    color: #707070;
+    text-align: end;
+    margin-bottom: 15px;
+  }
+
+  .call-info-phone {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .call-info-phone div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #5cb538;
+    font-size: 12px;
+    font-weight: 600;
+    gap: 5px;
+  }
+
+  .call-info-phone div img {
+    width: 18px;
+    height: 16px;
+  }
+
+  .call-info-phone>p {
+    font-size: 12px;
+    font-weight: 600;
+    color: #4b4b4b;
+  }
+
+  .phone-button {
+    display: none;
+  }
+
+  .contacts {
+    display: none;
+  }
+
+  .notice {
+    width: 50%;
+  }
+
+  .notice-b {
+    display: block;
+  }
+
+  .notice-header h5 {
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .notice-header-img {
+    display: block;
+    width: 20px;
+    height: 20px;
+  }
+
+  .notice-container {
+    margin-top: 30px;
+    width: 100%;
+  }
+
+  /* contacts-b */
+
+  .contacts-b {
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .contacts-b-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 7px;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 25px;
+  }
+
+  .contacts-b-header img {
+    width: 22px;
+    height: 22px;
+  }
+
+
+  .contacts-b-call-content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .contacts-b-call-content>img {
+    width: 45px;
+    height: auto;
+  }
+
+  .contacts-b-call-content-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    font-size: 12px;
+  }
+
+  .contacts-b-call-content-text div {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #303030;
+  }
+
+  .contacts-b-call-content-text div img {
+    width: 23px;
+    height: 21.81px;
+  }
+
+  .contacts-b-center-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+  }
+
+  .contacts-b-center-content-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    color: #707070;
+  }
+
+  .contacts-b-center-content-item img {
+    width: 57%;
+    height: auto;
+  }
+
+  .contacts-b-center-content-item p {
+    font-size: 8px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+
+  .contacts-b-header {
+    font-size: 24px;
+  }
+
+  .contacts-b-header img {
+    width: 26px;
+    height: 26px;
+  }
+
+  .contacts-b-center-content {
+    gap: 30px;
+  }
+
+
+  .contacts-b-call-content>img {
+    width: 60px;
+    height: auto;
+  }
+
+  .contacts-b-call-content-text {
+    font-size: 18px;
+  }
+
+  .contacts-b-call-content-text div {
+    font-size: 18px;
+  }
+
+  .contacts-b-call-content-text div img {
+    width: 26px;
+    height: 24px;
+  }
+
+  .contacts-b-center-content-item img {
+    width: auto;
+    height: auto;
+  }
+
+  .contacts-b-center-content-item p {
+    font-size: 12px;
+  }
+}
+
+
+
+@media screen and (min-width: 1910px) {
+  .info-text {
+    font-size: 20px;
+  }
+
+  .call-info>p {
+    font-size: 22px;
+  }
+
+  .call-info-phone div {
+    font-size: 24px;
+  }
+
+  .call-info-phone>p {
+    font-size: 24px;
+  }
+
+  .call-info-phone div img {
+    width: 26px;
+    height: 24px;
+  }
+
+  .notice-header h5 {
+    font-size: 32px;
+    font-weight: 700;
+  }
+
+  .notice-header-img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .contacts-b-header {
+    font-size: 32px;
+  }
+
+  .contacts-b-call-content-text div {
+    font-size: 22px;
+
+  }
+
+  .contacts-b-center-content {
+    gap: 60px;
+  }
+
+}

@@ -1,0 +1,154 @@
+.brand-princ {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  margin-top: 4em;
+}
+
+.brand-egg-title {
+  position: absolute;
+  top: -25px;
+  left: -3px;
+  z-index: 2;
+}
+
+.brand-main-title {
+  position: relative;
+  z-index: 3;
+}
+
+.brand-main-title>h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #303030;
+  text-align: start;
+  line-height: 1.4;
+}
+
+.brand-main-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #707070;
+  text-align: start;
+  margin-top: 1em;
+  line-height: 1.35;
+}
+
+.brand-main-text-2 {
+  width: 100%;
+  font-size: 16px;
+  font-weight: 500;
+  color: #707070;
+  text-align: center;
+  margin-top: 5em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.35;
+}
+
+.princCards-list {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  margin-top: 1em;
+  flex: 1;
+}
+
+.princ-cards {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.brand-princ-ellipse-green {
+  position: absolute;
+  width: auto;
+  height: 200px;
+  top: 535px;
+  left: -85px;
+}
+
+@media screen and (min-width: 768px) {
+  .princCards-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    align-items: start;
+    margin-top: 30px;
+  }
+
+  .brand-princ-ellipse-green {
+    top: 250px;
+  }
+}
+
+@media screen and (min-width: 1023px) {
+  .princCards-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    align-items: start;
+    margin-top: 40px;
+  }
+
+  .brand-princ-ellipse-green {
+    left: -28%;
+    height: 270px;
+    top: 170px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .brand-princ {
+    margin-top: 5em;
+  }
+
+  .brand-main-title>h3 {
+    font-size: 32px;
+  }
+
+  .brand-main-text {
+    font-size: 26px;
+  }
+
+  .brand-egg-title {
+    top: -27px;
+    left: 3px;
+  }
+
+  .brand-main-text-2 {
+    font-size: 26px;
+    margin-bottom: 70px;
+  }
+
+  .brand-princ-ellipse-green {
+    height: 385px;
+    top: 265px;
+    left: -27%;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .brand-princ-ellipse-green {
+    height: 57%;
+    top: 306px;
+    left: -27%;
+  }
+}
+
+@media screen and (min-width: 2100px) {
+  .brand-princ-ellipse-green {
+    height: 62%;
+    top: 306px;
+    left: -27%;
+  }
+}

@@ -1,0 +1,43 @@
+.brand-main-head {
+  width: 102vw;
+  height: 151px;
+  background-image: url("/assets/image/brand/s-head-img.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 -1em;
+}
+
+.brand-main-head-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #fff;
+}
+
+@media screen and (min-width: 1024px) {
+  .brand-main-head {
+    background-image: url("/assets/image/brand/head-img.png");
+    height: 205px;
+    margin: 0 -27%;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .brand-main-head {
+    height: 325px;
+  }
+
+  .brand-main-head-title {
+    font-size: 48px;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .brand-main-head {
+    height: 383px;
+  }
+}

@@ -1,0 +1,44 @@
+.little-egg-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    margin: 10px;
+}
+
+
+.little-egg {
+    width: 14.76px;
+    height: auto;
+}
+
+@media screen and (min-width: 1024px) {
+    .little-egg-container {
+        width: 38px;
+        height: 38px;
+        margin: 10px;
+    }
+
+    .little-egg {
+        width: 15px;
+        height: auto;
+
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .little-egg-container {
+        width: 50px;
+        height: 50px;
+        margin: 20px;
+    }
+
+    .little-egg {
+        width: 22px;
+        height: auto;
+
+    }
+
+}

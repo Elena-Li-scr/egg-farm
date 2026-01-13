@@ -1,0 +1,21 @@
+.product-button-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.product-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 25px;
+    color: #EA7913;
+    border: 1px solid #EA7913;
+    width: 181px;
+    height: 44px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 21px;
+}

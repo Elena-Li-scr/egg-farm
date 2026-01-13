@@ -1,0 +1,19 @@
+.logo {
+  display: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .logo {
+    display: block;
+    width: 15%;
+    height: auto;
+    margin-left: 22px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .logo {
+    width: auto;
+    height: auto;
+  }
+}

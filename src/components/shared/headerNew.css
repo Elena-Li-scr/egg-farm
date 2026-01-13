@@ -1,0 +1,154 @@
+.main-header-new {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    background-color: inherit;
+    font-size: 16px;
+    color: #303030;
+    position: relative;
+    z-index: 99;
+}
+
+.main-header-new-active {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    background-color: inherit;
+    color: #303030;
+    position: absolute;
+    z-index: 99;
+}
+
+.menu-icon {
+    display: block;
+    height: 24px;
+    width: 24px;
+    cursor: pointer;
+    background-color: inherit;
+    border: none;
+    margin: 15px;
+}
+
+.logo-small {
+    width: 17%;
+    height: auto;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 98;
+}
+
+.login-buttons,
+.login-buttons-white {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100%;
+    width: fit-content;
+    gap: 3%;
+}
+
+.login-buttons button,
+.login-buttons-white button {
+    font-size: clamp(12px, 1.3vw, 24px);
+    width: 100%;
+    padding-right: 15px;
+}
+
+.header-background {
+    display: none;
+}
+
+.logo-new {
+    display: none;
+}
+
+
+@media screen and (min-width: 768px) {
+    .logo-small {
+        width: 13%;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+
+    .logo-new {
+        display: block;
+        position: relative;
+        z-index: 99;
+        width: auto;
+        height: 100%;
+        margin-left: -1%;
+    }
+
+
+    .header-background {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.2);
+        z-index: 98;
+        margin-left: -16%;
+    }
+
+
+    .main-header-new-active {
+        height: 55px;
+        padding: 10px 0;
+        padding-right: 32%;
+    }
+
+    .logo-small {
+        display: none;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+
+    .overlay {
+        display: none;
+    }
+
+    .login-buttons button {
+        padding-right: 0px;
+    }
+
+    .login-buttons-white p {
+        position: relative;
+        z-index: 99;
+        color: #fff !important;
+
+    }
+
+}
+
+
+@media screen and (min-width: 1440px) {
+    .main-header-new-active {
+        height: 70px;
+        padding: 10px 0;
+        padding-right: 32%;
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .main-header-new-active {
+        height: 80px;
+        padding: 20px 0;
+        padding-right: 32%;
+    }
+}

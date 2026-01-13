@@ -1,0 +1,85 @@
+@font-face {
+  font-family: "Pretendard";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  touch-action: manipulation;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Pretendard", sans-serif;
+  font-weight: 500;
+}
+
+.main-container {
+  position: relative;
+  width: 100%;
+}
+
+.brand,
+.product {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+button {
+  cursor: pointer;
+  background-color: inherit;
+  border: none;
+  white-space: nowrap;
+  word-wrap: nowrap;
+}
+
+
+@media screen and (min-width: 1024px) {
+  .brand {
+    padding: 0 16%;
+  }
+
+  .main-container,
+  .product {
+    padding: 0 16%;
+  }
+
+}

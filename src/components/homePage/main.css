@@ -1,0 +1,10 @@
+.main {
+  position: relative;
+  padding: 5px 15px;
+}
+
+@media screen and (min-width: 1024px) {
+  .main {
+    padding-top: 85px;
+  }
+}

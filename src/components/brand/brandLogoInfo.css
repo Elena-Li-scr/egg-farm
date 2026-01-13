@@ -1,0 +1,314 @@
+.brand-logo-info {
+  width: 100%;
+  position: relative;
+  margin-top: 5em;
+}
+
+.brand-logo-info-text {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #707070;
+  text-align: left;
+}
+
+.brand-logo-gap {
+  height: 0px;
+}
+
+.brand-logo-type,
+.brand-color-type {
+  width: 100%;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  position: relative;
+  z-index: 3;
+}
+
+.brand-logo-type-title,
+.brand-color-type-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.brand-logo-type-main,
+.brand-color-type-main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.brand-logo-type-main {
+  position: relative;
+  z-index: 1;
+}
+
+.brand-logo-type-main-text,
+.brand-color-type-main-text {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #707070;
+  text-align: left;
+  margin-left: 20px;
+}
+
+.brand-logo-type-pic {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 20px;
+  margin-top: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.brand-color-type-pic {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.brand-logo-type-pic-eng {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 20px;
+}
+
+.brand-logo-type-pic-kor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 20px;
+}
+
+.brand-logo-type-ellipse-position {
+  position: absolute;
+  top: 157px;
+  right: -55px;
+  z-index: 0;
+}
+
+.brand-logo-type-ellipse-container {
+  position: relative;
+}
+
+.brand-logo-info-ellipse-brown-big {
+  position: absolute;
+  height: 108px;
+  width: auto;
+  top: 7px;
+  right: 33px;
+  z-index: 0;
+}
+
+.brand-logo-info-ellipse-brown {
+  position: absolute;
+  height: 18px;
+  width: auto;
+  top: -20px;
+  right: 90px;
+  z-index: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .brand-logo-info {
+    margin-top: 100px;
+  }
+
+  .brand-logo-type,
+  .brand-color-type {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .brand-logo-type-pic {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .brand-color-type-pic {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width: 70%;
+  }
+
+  .brand-logo-type-main,
+  .brand-color-type-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 78%;
+  }
+
+  .brand-logo-type-pic-eng {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .brand-logo-type-pic-kor {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .brand-logo-type-ellipse-position {
+    top: 635px;
+    right: -50px;
+    z-index: 0;
+  }
+
+  .brand-logo-info-ellipse-brown-big {
+    height: 150px;
+  }
+
+  .brand-logo-info-ellipse-brown {
+    height: 22px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .brand-logo-type-ellipse-position {
+    top: 515px;
+    right: -43%;
+    z-index: 0;
+  }
+
+  .brand-logo-info-ellipse-brown-big {
+    height: 230px;
+  }
+
+  .brand-logo-info-ellipse-brown {
+    height: 30px;
+    right: 145px
+  }
+
+  .brand-logo-type-main-text,
+  .brand-color-type-main-text {
+    font-size: 8px;
+  }
+
+  .brand-color-type-pic {
+    width: 67%;
+  }
+}
+
+
+@media screen and (min-width: 1440px) {
+  .brand-logo-info {
+    margin-top: 120px;
+  }
+
+  .brand-logo-gap {
+    display: none;
+  }
+
+  .brand-logo-info-text {
+    font-size: 26px;
+  }
+
+  .brand-logo-type-title,
+  .brand-color-type-title {
+    font-size: 24px;
+  }
+
+  .brand-logo-type-main-text,
+  .brand-color-type-main-text {
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 15px;
+  }
+
+  .brand-logo-type-pic {
+    gap: 100px;
+  }
+
+  .brand-color-type-pic {
+    width: 75%;
+  }
+
+  .brand-logo-type-ellipse-position {
+    top: 650px;
+    right: -40%;
+    z-index: 0;
+  }
+
+  .brand-logo-info-ellipse-brown-big {
+    height: 300px;
+    top: 35px;
+  }
+
+  .brand-logo-info-ellipse-brown {
+    height: 40px;
+    right: 158px
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .brand-logo-type-ellipse-position {
+    top: 760px;
+    right: -38%;
+    z-index: 0;
+  }
+
+  .brand-logo-type-main-text,
+  .brand-color-type-main-text {
+    font-size: 18px;
+  }
+
+
+  .brand-logo-info-ellipse-brown-big {
+    height: 504px;
+    top: 95px;
+  }
+
+  .brand-logo-info-ellipse-brown {
+    height: 76px;
+    right: 245px
+  }
+
+  .brand-color-type-pic {
+    width: 73%;
+  }
+
+}
+
+@media screen and (min-width: 2560px) {
+  .brand-logo-type-ellipse-position {
+    top: 960px;
+  }
+
+}

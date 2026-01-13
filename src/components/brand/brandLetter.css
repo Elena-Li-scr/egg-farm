@@ -1,0 +1,138 @@
+.brand-letter {
+  position: relative;
+}
+
+.brand-letter-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+  margin-top: 30px;
+  z-index: 2;
+}
+
+.brand-letter-title {
+  position: relative;
+  z-index: 2;
+}
+
+.brand-letter-title h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.brand-letter-subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  line-height: 1.35;
+}
+
+.egg-letter-title {
+  position: absolute;
+  top: -21px;
+  left: -4px;
+  z-index: 1;
+}
+
+.brand-letter-text {
+  font-size: 16px;
+  font-weight: 500;
+  text-align: start;
+  margin-bottom: 1em;
+  line-height: 1.5;
+}
+
+.brand-letter-img {
+  width: 40%;
+  height: auto;
+  align-self: flex-end;
+}
+
+.brand-center-img {
+  display: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .egg-letter-title {
+    position: absolute;
+    top: -25px;
+    left: -4px;
+    z-index: 1;
+  }
+
+  .brand-letter-container {
+    width: 80%;
+  }
+
+  .brand-letter-title h1 {
+    font-size: 16px;
+  }
+
+  .brand-letter-subtitle {
+    font-size: 18px;
+  }
+
+  .brand-letter-text {
+    font-size: 13px;
+  }
+
+  .brand-letter {
+    position: relative;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .brand-letter-img {
+    align-self: flex-start;
+  }
+
+  .brand-center-img {
+    width: 90%;
+    height: auto;
+    display: block;
+    position: absolute;
+    top: 15%;
+    right: -28%;
+    z-index: 1;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .brand-letter-title h1 {
+    font-size: 24px;
+  }
+
+  .brand-letter-subtitle {
+    font-size: 26px;
+  }
+
+  .brand-letter-text {
+    font-size: 19px;
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .brand-letter-title h1 {
+    font-size: 32px;
+  }
+
+  .brand-letter-subtitle {
+    font-size: 36px;
+  }
+
+  .brand-letter-text {
+    font-size: 24px;
+  }
+
+  .brand-center-img {
+    width: auto;
+    height: 110%;
+
+  }
+}
